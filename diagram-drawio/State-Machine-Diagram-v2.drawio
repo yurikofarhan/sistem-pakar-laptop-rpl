@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio" version="26.0.0">
+  <diagram name="Siklus Sesi Konsultasi" id="sm-1">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1title" value="SISTEM PAKAR REKOMENDASI SPESIFIKASI LAPTOP" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="8" width="1120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1sub" value="Siklus Sesi Konsultasi" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;strokeColor=none;fillColor=none;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="40" y="36" width="1120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p1cont" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;arcSize=2;absoluteArcSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1120" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="p1tab" value="Objek : DiagnosticSession" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="64" y="76" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1tbox" value="&lt;b&gt;Keterangan Transisi&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Event (Aksi Pengguna)&lt;br&gt;Kondisi [opsional]&lt;br&gt;[Kondisi jika ada syarat tertentu]&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="60" y="514" width="290" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p1init" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="535" y="150" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1pend" value="&lt;b&gt;Pending&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Sesi baru dibuat, inferensi dijalankan&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="440" y="230" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1comp" value="&lt;b&gt;Completed&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Infer, rekomendasi, dan simpan berhasil&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="900" y="230" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1cancel" value="&lt;b&gt;Dibatalkan&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Transaksi gagal lalu di-rollback&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="440" y="420" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1fin" value="" style="ellipse;html=1;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="535" y="540" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1fini" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="542" y="547" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p1e1" value="Sesi dibuat dengan input_facts" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p1init" target="p1pend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="40" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1e2" value="infer, rekomendasi, dan simpan berhasil" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p1pend" target="p1comp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="0" y="-12" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1e3" value="Transaksi gagal lalu di-rollback" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p1pend" target="p1cancel">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="56" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p1cancel" target="p1fin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p1comp" target="p1fin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1sym" value="&lt;b&gt;KETERANGAN SIMBOL&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="40" y="666" width="540" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="p1syms0" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="56" y="704" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p1syml0" value="Initial State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="702" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1syms1" value="" style="ellipse;html=1;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="732" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p1symt1x" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="736" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="p1syml1" value="Final State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="730" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1symsw0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="52" y="760" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p1syml2" value="State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="758" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1syms3" value="&amp;#8594;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontColor=#333333;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="780" width="34" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p1syml3" value="Transition (Transisi / Perpindahan State)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="786" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1spo" value="&lt;b&gt;PENJELASAN STATE&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="620" y="666" width="540" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="p1spok0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="632" y="715" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p1spol0" value="&lt;b&gt;Pending&lt;/b&gt; : Sesi dibuat; status inferensi internal: no_matching_rules, partially_covered, incomplete_specifications, complete" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="702" width="476" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p1spok1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="632" y="757" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p1spol1" value="&lt;b&gt;Completed&lt;/b&gt; : Inferensi, rekomendasi, dan penyimpanan berhasil" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="744" width="476" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p1spok2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="632" y="799" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p1spol2" value="&lt;b&gt;Dibatalkan&lt;/b&gt; : Transaksi gagal lalu di-rollback" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="786" width="476" height="38" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Status Verifikasi Spesifikasi" id="sm-2">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2title" value="SISTEM PAKAR REKOMENDASI SPESIFIKASI LAPTOP" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="8" width="1120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2sub" value="Status Verifikasi Spesifikasi" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;strokeColor=none;fillColor=none;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="40" y="36" width="1120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p2cont" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;arcSize=2;absoluteArcSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1120" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="p2tab" value="Objek : LaptopSpec (verification_status)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="64" y="76" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2tbox" value="&lt;b&gt;Keterangan Transisi&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Event (Aksi Pengguna)&lt;br&gt;Kondisi [opsional]&lt;br&gt;[Kondisi jika ada syarat tertentu]&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="60" y="374" width="290" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p2init" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="555" y="150" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2pend" value="&lt;b&gt;Pending&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Menunggu peninjauan admin&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="460" y="250" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2ver" value="&lt;b&gt;Verified&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Disetujui; dipakai untuk rekomendasi&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="880" y="250" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2rej" value="&lt;b&gt;Rejected&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Ditolak; alasan wajib disimpan&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="250" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2e1" value="Teknisi mengajukan spesifikasi" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p2init" target="p2pend">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="66" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2e2" value="Admin membuat data langsung" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p2init" target="p2ver">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2e3" value="Admin menyetujui pengajuan" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="p2pend" target="p2ver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2e4" value="Teknisi mengubah spesifikasi" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="p2ver" target="p2pend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2e5" value="Admin menolak dengan alasan" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="p2pend" target="p2rej">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2e6" value="Teknisi mengajukan ulang" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="p2rej" target="p2pend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2sym" value="&lt;b&gt;KETERANGAN SIMBOL&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="40" y="526" width="540" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="p2syms0" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="56" y="564" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p2syml0" value="Initial State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="562" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2syms1" value="" style="ellipse;html=1;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="592" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p2symt1x" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="596" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="p2syml1" value="Final State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="590" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2symsw0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="52" y="620" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p2syml2" value="State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="618" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2syms3" value="&amp;#8594;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontColor=#333333;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="640" width="34" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p2syml3" value="Transition (Transisi / Perpindahan State)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="646" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2spo" value="&lt;b&gt;PENJELASAN STATE&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="620" y="526" width="540" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="p2spok0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="632" y="575" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p2spol0" value="&lt;b&gt;Verified&lt;/b&gt; : Disetujui admin; hanya status ini yang dipakai untuk rekomendasi" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="562" width="476" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p2spok1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="632" y="617" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p2spol1" value="&lt;b&gt;Pending&lt;/b&gt; : Diajukan teknisi atau diubah kembali; menunggu peninjauan" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="604" width="476" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p2spok2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="632" y="659" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p2spol2" value="&lt;b&gt;Rejected&lt;/b&gt; : Ditolak admin; alasan penolakan wajib disimpan" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="646" width="476" height="38" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Status Katalog Laptop" id="sm-3">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3title" value="SISTEM PAKAR REKOMENDASI SPESIFIKASI LAPTOP" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="8" width="1120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3sub" value="Status Katalog Laptop" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;strokeColor=none;fillColor=none;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="40" y="36" width="1120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p3cont" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;arcSize=2;absoluteArcSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1120" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="p3tab" value="Objek : LaptopSpec (status aktif katalog)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="64" y="76" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3tbox" value="&lt;b&gt;Keterangan Transisi&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Event (Aksi Pengguna)&lt;br&gt;Kondisi [opsional]&lt;br&gt;[Kondisi jika ada syarat tertentu]&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="60" y="374" width="290" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p3init" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="555" y="150" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3on" value="&lt;b&gt;Aktif&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Ikut perhitungan rekomendasi&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="460" y="230" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p3off" value="&lt;b&gt;Nonaktif&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Tidak ikut perhitungan rekomendasi&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="460" y="390" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p3e1" value="Dibuat dengan is_active true" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p3init" target="p3on">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="58" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3e2" value="Admin menonaktifkan" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p3on" target="p3off">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="12" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3e3" value="Admin mengaktifkan kembali" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p3off" target="p3on">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="430" />
+              <mxPoint x="850" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3sym" value="&lt;b&gt;KETERANGAN SIMBOL&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="40" y="526" width="540" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="p3syms0" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="56" y="564" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p3syml0" value="Initial State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="562" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3syms1" value="" style="ellipse;html=1;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="592" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p3symt1x" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="596" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="p3syml1" value="Final State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="590" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3symsw0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="52" y="620" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p3syml2" value="State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="618" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3syms3" value="&amp;#8594;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontColor=#333333;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="640" width="34" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p3syml3" value="Transition (Transisi / Perpindahan State)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="646" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3spo" value="&lt;b&gt;PENJELASAN STATE&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="620" y="526" width="540" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="p3spok0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="632" y="575" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p3spol0" value="&lt;b&gt;Aktif&lt;/b&gt; : Laptop ikut perhitungan rekomendasi" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="562" width="476" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p3spok1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="632" y="617" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p3spol1" value="&lt;b&gt;Nonaktif&lt;/b&gt; : Laptop tidak ikut perhitungan rekomendasi" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="604" width="476" height="38" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Status Aturan" id="sm-4">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p4title" value="SISTEM PAKAR REKOMENDASI SPESIFIKASI LAPTOP" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="8" width="1120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p4sub" value="Status Aturan" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;strokeColor=none;fillColor=none;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="40" y="36" width="1120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p4cont" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;arcSize=2;absoluteArcSize=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1120" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="p4tab" value="Objek : Rule (is_active)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="64" y="76" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p4tbox" value="&lt;b&gt;Keterangan Transisi&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Event (Aksi Pengguna)&lt;br&gt;Kondisi [opsional]&lt;br&gt;[Kondisi jika ada syarat tertentu]&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="60" y="374" width="290" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="p4init" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="555" y="150" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p4on" value="&lt;b&gt;Aktif&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Dimuat oleh proses inferensi&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="460" y="230" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p4off" value="&lt;b&gt;Nonaktif&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Dilewati inferensi; riwayat tetap ada&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="460" y="390" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p4e1" value="Dibuat dengan is_active true" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p4init" target="p4on">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="58" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4e2" value="Admin mengubah is_active menjadi false" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p4on" target="p4off">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="12" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4e3" value="Admin mengaktifkan kembali" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p4off" target="p4on">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="430" />
+              <mxPoint x="850" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4sym" value="&lt;b&gt;KETERANGAN SIMBOL&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="40" y="526" width="540" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="p4syms0" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="56" y="564" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p4syml0" value="Initial State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="562" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p4syms1" value="" style="ellipse;html=1;fillColor=none;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="56" y="592" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p4symt1x" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="596" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="p4syml1" value="Final State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="590" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p4symsw0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="52" y="620" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p4syml2" value="State" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="618" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p4syms3" value="&amp;#8594;" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontColor=#333333;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="640" width="34" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="p4syml3" value="Transition (Transisi / Perpindahan State)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="96" y="646" width="470" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p4spo" value="&lt;b&gt;PENJELASAN STATE&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="620" y="526" width="540" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="p4spok0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="632" y="575" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p4spol0" value="&lt;b&gt;Aktif&lt;/b&gt; : Hanya aturan aktif yang dimuat oleh infer" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="562" width="476" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="p4spok1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="632" y="617" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="p4spol1" value="&lt;b&gt;Nonaktif&lt;/b&gt; : Aturan dilewati; riwayat diagnosis tetap ada" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="672" y="604" width="476" height="38" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

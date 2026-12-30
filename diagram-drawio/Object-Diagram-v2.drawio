@@ -1,0 +1,123 @@
+<mxfile host="Electron" pages="2">
+  <diagram name="Snapshot Sesi Konsultasi" id="page-1">
+    <mxGraphModel dx="1509" dy="928" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titlecell-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;fontColor=#000000;spacingBottom=6;" value="Snapshot Sesi Konsultasi" vertex="1">
+          <mxGeometry height="46" width="1480" x="40" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="oUser" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;andi : User&lt;/u&gt;" vertex="1">
+          <mxGeometry height="102" width="320" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="oUsera" parent="oUser" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 7&#xa;name = &quot;Andi Pratama&quot;&#xa;email = &quot;andi@example.com&quot;&#xa;role = &quot;user&quot;" vertex="1">
+          <mxGeometry height="76" width="320" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="oSess" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;sesi102 : DiagnosticSession&lt;/u&gt;" vertex="1">
+          <mxGeometry height="153" width="420" x="560" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="oSessa" parent="oSess" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 102&#xa;user_id = 7&#xa;status = &quot;completed&quot;&#xa;score = null&#xa;laptop_spec_id = 45&#xa;input_facts = { usage : &quot;programming&quot;,&#xa;  budget_range : &quot;&lt;= 12000000&quot;, ram_gb : 16 }" vertex="1">
+          <mxGeometry height="127" width="420" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="oRec" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;rec301 : Recommendation&lt;/u&gt;" vertex="1">
+          <mxGeometry height="136" width="400" x="1120" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="oReca" parent="oRec" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 301&#xa;diagnostic_session_id = 102&#xa;laptop_spec_id = 45&#xa;rank = 1&#xa;match_reason = &quot;RAM &gt;= 16 GB,&#xa;  processor kelas menengah&quot;" vertex="1">
+          <mxGeometry height="110" width="400" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="oSpec" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;spec45 : LaptopSpec&lt;/u&gt;" vertex="1">
+          <mxGeometry height="170" width="400" x="1120" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="oSpeca" parent="oSpec" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 45&#xa;brand = &quot;Lenovo&quot;&#xa;model = &quot;IdeaPad Slim 5&quot;&#xa;price = 10500000&#xa;ram_gb = 16&#xa;storage_gb = 512&#xa;verification_status = &quot;verified&quot;&#xa;is_active = true" vertex="1">
+          <mxGeometry height="144" width="400" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="oRule" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;rule11 : Rule&lt;/u&gt;" vertex="1">
+          <mxGeometry height="119" width="420" x="40" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="oRulea" parent="oRule" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 11&#xa;name = &quot;Programming Laptop&quot;&#xa;priority = 80&#xa;is_active = true&#xa;activation = &quot;once&quot;" vertex="1">
+          <mxGeometry height="93" width="420" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="oket" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;KETERANGAN&lt;/b&gt;&lt;br&gt;Bentuk objek : nama_objek : nama_kelas&lt;br&gt;Atribut      : atribut = nilai&lt;br&gt;Garis penuh  : relasi antar objek&lt;br&gt;Garis putus  : ketergantungan (jejak rule)" vertex="1">
+          <mxGeometry height="150" width="420" x="40" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="o-l1" edge="1" parent="1" source="oSess" style="html=1;endArrow=none;strokeColor=#333333;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="oUser" value="user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o-l2" edge="1" parent="1" source="oSess" style="html=1;endArrow=none;strokeColor=#333333;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="oRec" value="recommendations">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o-l3" edge="1" parent="1" source="oRec" style="html=1;endArrow=none;strokeColor=#333333;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oSpec" value="laptopSpec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o-l4" edge="1" parent="1" source="oRule" style="html=1;endArrow=open;dashed=1;strokeColor=#666666;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.12;entryY=1;entryDx=0;entryDy=0;curved=0;" target="oSess" value="terpicu (matched_rule_ids)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o-l5" edge="1" parent="1" source="oSess" style="html=1;endArrow=none;strokeColor=#333333;rounded=1;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="oSpec" value="laptopSpec">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="854" y="575" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Snapshot Pengajuan dan Verifikasi" id="page-2">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titlecell-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;fontColor=#000000;spacingBottom=6;" value="Snapshot Pengajuan dan Verifikasi" vertex="1">
+          <mxGeometry x="40" y="50" width="1380" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="oBudi" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;budi : User&lt;/u&gt;" vertex="1">
+          <mxGeometry x="40" y="110" width="320" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="oBudia" parent="oBudi" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 9&#xa;name = &quot;Budi Santoso&quot;&#xa;role = &quot;teknisi&quot;" vertex="1">
+          <mxGeometry x="0" y="26" width="320" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="oAdmin" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;admin1 : User&lt;/u&gt;" vertex="1">
+          <mxGeometry x="40" y="390" width="320" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="oAdmina" parent="oAdmin" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 1&#xa;name = &quot;Administrator&quot;&#xa;role = &quot;admin&quot;" vertex="1">
+          <mxGeometry x="0" y="26" width="320" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="oSpec2" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;spec57 : LaptopSpec&lt;/u&gt;" vertex="1">
+          <mxGeometry x="560" y="110" width="420" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="oSpec2a" parent="oSpec2" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 57&#xa;brand = &quot;ASUS&quot;&#xa;model = &quot;Vivobook 14&quot;&#xa;verification_status = &quot;pending&quot;&#xa;submitted_by = 9&#xa;verified_by = null" vertex="1">
+          <mxGeometry x="0" y="26" width="420" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="oVer" parent="1" style="swimlane;fontStyle=0;align=center;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;container=1;collapsible=0;" value="&lt;u&gt;verif88 : LaptopVerification&lt;/u&gt;" vertex="1">
+          <mxGeometry x="560" y="450" width="420" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="oVera" parent="oVer" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=3;fontSize=11;strokeColor=none;fillColor=none;overflow=hidden;" value="id = 88&#xa;laptop_spec_id = 57&#xa;submitted_by = 9&#xa;reviewed_by = 1&#xa;status = &quot;approved&quot;&#xa;note = &quot;Spesifikasi sesuai&quot;" vertex="1">
+          <mxGeometry x="0" y="26" width="420" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pket" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;KETERANGAN&lt;/b&gt;&lt;br&gt;Bentuk objek : nama_objek : nama_kelas&lt;br&gt;Atribut      : atribut = nilai&lt;br&gt;Garis penuh  : relasi antar objek" vertex="1">
+          <mxGeometry x="1080" y="110" width="340" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p-note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=6;fontSize=11;size=14;" value="Status LaptopSpec menjadi verified setelah admin menyetujui; riwayat tetap tersimpan di LaptopVerification." vertex="1">
+          <mxGeometry x="1080" y="450" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p-l1" style="html=1;endArrow=none;strokeColor=#333333;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="submittedBy" edge="1" parent="1" source="oSpec2" target="oBudi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-l2" style="html=1;endArrow=none;strokeColor=#333333;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="laptopSpec" edge="1" parent="1" source="oVer" target="oSpec2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-l3" style="html=1;endArrow=none;strokeColor=#333333;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="reviewer" edge="1" parent="1" source="oVer" target="oAdmin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-l4" style="html=1;endArrow=none;strokeColor=#333333;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.2;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="submitter" edge="1" parent="1" source="oVer" target="oBudi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="644" y="300" />
+              <mxPoint x="200" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,265 @@
+<mxfile host="Electron" pages="2">
+  <diagram name="Produksi Railway dan Neon" id="page-1">
+    <mxGraphModel dx="1246" dy="767" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fr1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="610" width="1560" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="titlecell-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" value="Produksi Railway dan Neon" vertex="1">
+          <mxGeometry height="34" width="1560" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fr1tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;fontStyle=1;" value="deployment Sistem Pakar Laptop - Produksi" vertex="1">
+          <mxGeometry height="24" width="320" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dev1" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;Client Device" vertex="1">
+          <mxGeometry height="250" width="250" x="110" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="bWeb1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="Web Browser" vertex="1">
+          <mxGeometry height="60" width="210" x="130" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="bMob1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="Mobile Browser" vertex="1">
+          <mxGeometry height="60" width="210" x="130" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="nRail" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;Application Server (Railway - Docker Container)" vertex="1">
+          <mxGeometry height="430" width="500" x="690" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="eeCaddy" parent="nRail" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef4ff;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=4;align=center;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;Caddy 2 (Web Server + FastCGI Proxy)&lt;br&gt;PORT (default 8080)" vertex="1">
+          <mxGeometry height="140" width="450" x="25" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="aStatic" parent="eeCaddy" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Static Assets (public/build - hasil Vite)" vertex="1">
+          <mxGeometry height="50" width="410" x="20" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="eeFpm" parent="nRail" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef4ff;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=4;align=center;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;PHP-FPM 8.3 (FastCGI :9000)" vertex="1">
+          <mxGeometry height="155" width="450" x="25" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="aApp" parent="eeFpm" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Laravel Application (Inertia + Vue 3)" vertex="1">
+          <mxGeometry height="55" width="410" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="pFpm" edge="1" parent="nRail" source="eeCaddy" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="eeFpm" value="FastCGI (127.0.0.1:9000)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNeon" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;Database Server (Neon)" vertex="1">
+          <mxGeometry height="90" width="440" x="740" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="dbPg1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;verticalAlign=middle;align=center;" value="&amp;lt;&amp;lt;database&amp;gt;&amp;gt;&lt;br&gt;PostgreSQL (Data, Session, Cache, Queue)" vertex="1">
+          <mxGeometry height="50" width="390" x="765" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="dleg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;KETERANGAN&lt;/b&gt;" vertex="1">
+          <mxGeometry height="224" width="430" x="80" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegk0" parent="1" style="shape=cube;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="756" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegt0" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Node &amp;lt;&amp;lt;device&amp;gt;&amp;gt; (kubus)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="754" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegk1" parent="1" style="shape=cube;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Node &amp;lt;&amp;lt;node&amp;gt;&amp;gt; / server" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegk2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef4ff;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Execution Environment" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="806" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegk3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="834" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegt3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Artifact (aplikasi / file)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="832" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegdb" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegdbt" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Database (&amp;lt;&amp;lt;database&amp;gt;&amp;gt;)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegk4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="886" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegt4" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Communication path (garis penuh)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegk5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;dashed=1;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="dlegt5" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Dependency / uses (garis putus)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="ddesc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;DESKRIPSI DEPLOYMENT&lt;/b&gt;&lt;br&gt;1. Client mengakses aplikasi via HTTPS (443) ke Railway Edge Proxy, yang menghentikan TLS.&lt;br&gt;2. Edge Proxy meneruskan request ke Caddy lewat HTTP pada PORT (default 8080). Caddy berjalan dengan auto_https off.&lt;br&gt;3. Caddy menyajikan file statis dari public/ (termasuk public/build hasil Vite) dan meneruskan request PHP ke PHP-FPM via FastCGI (127.0.0.1:9000).&lt;br&gt;4. PHP-FPM 8.3 menjalankan Laravel (Inertia + Vue 3). Caddy dan PHP-FPM berbagi direktori /app di container yang sama.&lt;br&gt;5. Aplikasi terhubung ke PostgreSQL (Neon) lewat TCP 5432 dengan TLS.&lt;br&gt;6. Node.js hanya digunakan pada build stage Docker (npm run build) dan tidak ada di container produksi." vertex="1">
+          <mxGeometry height="180" width="520" x="540" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="dspec" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;SPESIFIKASI NODE&lt;/b&gt;&lt;br&gt;Client Device: laptop/HP menjalankan browser.&lt;br&gt;Railway Edge Proxy: gerbang publik Railway, terminasi TLS, meneruskan HTTP ke container.&lt;br&gt;Application Server: Railway, satu Docker container (php:8.3-fpm + Caddy 2), PORT dari Railway (default 8080).&lt;br&gt;Database Server: Neon PostgreSQL." vertex="1">
+          <mxGeometry height="180" width="420" x="1100" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="nEdge" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;Railway Edge Proxy" vertex="1">
+          <mxGeometry height="120" width="210" x="400" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="pEdge" edge="1" parent="1" source="dev1" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="nEdge" value="HTTPS (443)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pCaddy" edge="1" parent="1" source="nEdge" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="eeCaddy" value="HTTP (PORT, default 8080)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-34" as="offset" />
+            <Array as="points">
+              <mxPoint x="665" y="275" />
+              <mxPoint x="665" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pDb" edge="1" parent="1" source="aApp" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dbPg1" value="TCP (5432) TLS">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="525" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Lingkungan Pengembangan Lokal" id="page-2">
+    <mxGraphModel dx="1246" dy="767" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titlecell-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" value="Lingkungan Pengembangan Lokal" vertex="1">
+          <mxGeometry height="34" width="1560" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fr2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="560" width="1560" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="fr2tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;align=left;verticalAlign=middle;spacingLeft=6;fontSize=11;fontStyle=1;" value="deployment Sistem Pakar Laptop - Lokal" vertex="1">
+          <mxGeometry height="24" width="320" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dev2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;Perangkat Pengembang" vertex="1">
+          <mxGeometry height="250" width="250" x="110" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="bWeb2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="Web Browser" vertex="1">
+          <mxGeometry height="60" width="210" x="130" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="bTerm2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="Terminal / CLI" vertex="1">
+          <mxGeometry height="60" width="210" x="130" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="nLocal" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;App Server Lokal (Windows)" vertex="1">
+          <mxGeometry height="320" width="440" x="460" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="eeLocal" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef4ff;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=4;align=center;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;PHP 8.3 CLI" vertex="1">
+          <mxGeometry height="62" width="390" x="485" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="aServe" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;php artisan serve (:8000)" vertex="1">
+          <mxGeometry height="62" width="390" x="485" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="lApp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Laravel Application (Inertia + Vue 3)" vertex="1">
+          <mxGeometry height="68" width="390" x="485" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="nPg" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;Database Server (PostgreSQL)" vertex="1">
+          <mxGeometry height="150" width="440" x="460" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="dbPg2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;verticalAlign=middle;align=center;" value="&amp;lt;&amp;lt;database&amp;gt;&amp;gt;&lt;br&gt;PostgreSQL (laptop_expert_system)" vertex="1">
+          <mxGeometry height="72" width="390" x="485" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="nVite" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=8;align=center;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;Vite Dev Server" vertex="1">
+          <mxGeometry height="200" width="340" x="1080" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="eeVite" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef4ff;strokeColor=#6c8ebf;fontSize=11;verticalAlign=top;spacingTop=4;align=center;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;Node.js runtime" vertex="1">
+          <mxGeometry height="66" width="300" x="1100" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="aVite2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;verticalAlign=middle;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Aset &amp; HMR (:5173)" vertex="1">
+          <mxGeometry height="40" width="300" x="1100" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="lleg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;KETERANGAN&lt;/b&gt;" vertex="1">
+          <mxGeometry height="224" width="430" x="80" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="llegk0" parent="1" style="shape=cube;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="696" as="geometry" />
+        </mxCell>
+        <mxCell id="llegt0" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Node &amp;lt;&amp;lt;device&amp;gt;&amp;gt; (kubus)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="llegk1" parent="1" style="shape=cube;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="722" as="geometry" />
+        </mxCell>
+        <mxCell id="llegt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Node &amp;lt;&amp;lt;node&amp;gt;&amp;gt; / server" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="llegk2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef4ff;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="748" as="geometry" />
+        </mxCell>
+        <mxCell id="llegt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Execution Environment" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="llegk3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="llegt3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Artifact (aplikasi / file)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="772" as="geometry" />
+        </mxCell>
+        <mxCell id="llegdb" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="llegdbt" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Database (&amp;lt;&amp;lt;database&amp;gt;&amp;gt;)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="798" as="geometry" />
+        </mxCell>
+        <mxCell id="llegk4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="llegt4" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Communication path (garis penuh)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="824" as="geometry" />
+        </mxCell>
+        <mxCell id="llegk5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;dashed=1;" value="" vertex="1">
+          <mxGeometry height="16" width="30" x="92" y="852" as="geometry" />
+        </mxCell>
+        <mxCell id="llegt5" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;strokeColor=none;fillColor=none;" value="Dependency / uses (garis putus)" vertex="1">
+          <mxGeometry height="20" width="364" x="134" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="ldesc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;DESKRIPSI DEPLOYMENT&lt;/b&gt;&lt;br&gt;1. Browser mengakses aplikasi Laravel di localhost:8000 (php artisan serve).&lt;br&gt;2. Browser mengambil aset front-end dan HMR langsung dari Vite Dev Server di localhost:5173 (HTTP / WebSocket).&lt;br&gt;3. Laravel membaca public/hot untuk mengetahui alamat Vite.&lt;br&gt;4. Aplikasi terhubung ke PostgreSQL lokal (127.0.0.1:5432)." vertex="1">
+          <mxGeometry height="180" width="520" x="540" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="lspec" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#ffffff;strokeColor=#999999;" value="&lt;b&gt;SPESIFIKASI NODE&lt;/b&gt;&lt;br&gt;Perangkat: Laptop pengembang + browser/CLI.&lt;br&gt;App Server Lokal: Windows, PHP 8.3 CLI + Composer.&lt;br&gt;Database Server: PostgreSQL lokal, 127.0.0.1:5432/laptop_expert_system.&lt;br&gt;Vite Dev Server: Node.js runtime, :5173 (HMR)." vertex="1">
+          <mxGeometry height="180" width="420" x="1100" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="lc1" edge="1" parent="1" source="bWeb2" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="aServe" value="HTTP (localhost:8000)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="255" />
+              <mxPoint x="410" y="289" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lc2" edge="1" parent="1" source="lApp" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.18;entryY=0;" target="dbPg2" value="TCP (5432)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="440" />
+              <mxPoint x="555" y="440" />
+              <mxPoint x="555" y="520" />
+            </Array>
+            <mxPoint as="offset" x="30" y="-26" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lc3" edge="1" parent="1" source="bWeb2" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;entryX=0.5;entryY=0;" target="nVite" value="HTTP / WebSocket (:5173)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="445" y="243" />
+              <mxPoint x="445" y="102" />
+              <mxPoint x="1250" y="102" />
+            </Array>
+            <mxPoint as="offset" x="0" y="-14" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lc4" edge="1" parent="1" source="lApp" style="html=1;endArrow=open;endFill=0;dashed=1;rounded=0;strokeColor=#666666;strokeWidth=1.3;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="aVite2" value="public/hot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="370" />
+              <mxPoint x="1000" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

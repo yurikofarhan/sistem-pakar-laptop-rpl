@@ -1,0 +1,167 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="XwM9O3iNl9M5U4cXzI-s">
+    <mxGraphModel dx="2642" dy="1102" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;verticalAlign=top;fontSize=15;fontStyle=1;fontColor=#333333;" value="&lt;span style=&quot;color: rgb(26, 26, 26); font-size: 24px; white-space: nowrap;&quot;&gt;Use Case Diagram — Sistem Pakar Rekomendasi Laptop&lt;/span&gt;" vertex="1">
+          <mxGeometry height="1370" width="1140" x="-570" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Melihat Beranda dan Panduan" vertex="1">
+          <mxGeometry height="64" width="250" x="-125" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Registrasi Akun" vertex="1">
+          <mxGeometry height="64" width="250" x="-125" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Login" vertex="1">
+          <mxGeometry height="64" width="250" x="-125" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Logout" vertex="1">
+          <mxGeometry height="64" width="250" x="-125" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Mengelola Profil" vertex="1">
+          <mxGeometry height="64" width="250" x="-125" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Melakukan Konsultasi" vertex="1">
+          <mxGeometry height="64" width="250" x="-450" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Menerima Rekomendasi Laptop" vertex="1">
+          <mxGeometry height="64" width="250" x="-450" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Membandingkan Kandidat Laptop" vertex="1">
+          <mxGeometry height="64" width="250" x="-450" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Melihat Riwayat Konsultasi" vertex="1">
+          <mxGeometry height="64" width="250" x="-450" y="1006" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Mengelola Data Laptop" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Mengajukan Usulan Laptop" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Memverifikasi Usulan Laptop" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Melihat Status Verifikasi Laptop" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Mengelola Pengguna" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Mengelola Basis Aturan" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Mengelola Pertanyaan Konsultasi" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Menjalankan Simulasi Inferensi" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Memvalidasi Basis Pengetahuan" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a2a3a;" value="Melihat Riwayat Diagnostik Pengguna" vertex="1">
+          <mxGeometry height="64" width="250" x="265" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-24" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;fontStyle=1;fontColor=#1a1a1a;" value="Pengunjung" vertex="1">
+          <mxGeometry height="80" width="40" x="-740" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-25" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;fontStyle=1;fontColor=#1a1a1a;" value="Mahasiswa" vertex="1">
+          <mxGeometry height="80" width="40" x="-740" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-26" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;fontStyle=1;fontColor=#1a1a1a;" value="Teknisi" vertex="1">
+          <mxGeometry height="80" width="40" x="770" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-27" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;fontStyle=1;fontColor=#1a1a1a;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="690" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-29" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-24" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-30" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-24" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-31" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-24" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-32" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-25" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-33" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-25" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-34" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-25" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-35" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-25" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-36" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-25" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-37" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-25" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-38" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-25" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-39" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-26" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-40" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-26" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-41" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-26" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-42" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-43" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-44" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-45" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-46" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-47" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-48" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-49" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-27" style="endArrow=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-50" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-28" style="endArrow=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="1304" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-51" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-28" style="endArrow=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-205" y="1304" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-52" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-10" style="endArrow=open;endFill=0;dashed=1;html=1;fontSize=11;fontStyle=2;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-11" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-53" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-11" style="endArrow=open;endFill=0;dashed=1;html=1;fontSize=11;fontStyle=2;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-12" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-54" edge="1" parent="1" source="I-_Dlsi8n7jWUiFSCZzT-15" style="endArrow=open;endFill=0;dashed=1;html=1;fontSize=11;fontStyle=2;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="I-_Dlsi8n7jWUiFSCZzT-14" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I-_Dlsi8n7jWUiFSCZzT-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;verticalAlign=top;align=left;fontSize=11;spacingLeft=8;spacingTop=6;fontColor=#333333;" value="&lt;b&gt;Keterangan&lt;/b&gt;&lt;br&gt;&lt;br&gt;— Garis asosiasi: aktor berinteraksi dengan use case&lt;br&gt;⇢ «include»: use case selalu menjalankan use case lain&lt;br&gt;⇢ «extend»: use case memperluas use case lain" vertex="1">
+          <mxGeometry height="150" width="320" x="-780" y="1510" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
